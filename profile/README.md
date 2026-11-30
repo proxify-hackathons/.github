@@ -6,13 +6,13 @@ A five-day solo hackathon for developers in the Proxify network. Pick one of two
 
 ### The challenges
 
-**Learning paths**
+**Go beyond your stack**
 
-Build a service that takes a developer's current skills and a goal, such as a role, a project or a new stack, and returns a personal learning path they can work through step by step. You build it with coding agents, in a stack outside your own.
+Build a service that takes a developer's current skills and a goal, such as a role, a project or a new stack, and returns a personal learning path they can work through step by step.
 
-**Agent that learns**
+**Never say it twice**
 
-Give your coding agent a memory for a project, so you never say the same thing twice. You build it as a Claude Code plugin: it keeps what was agreed and why, ends a rule when it stops applying, and brings the right part back at the right moment in a later session.
+Build a Claude Code plugin that learns your project as you work, notices when something stops being true, and brings back the right thing at the moment it matters.
 
 ### Timeline
 
@@ -27,7 +27,7 @@ All times CET.
 | **December 9–14** | Scoring. We score every entry. |
 | **Monday, December 14, 12:00** | Results. We publish the winners, and you see your own score and feedback. |
 
-Questions? Ask in the #hackathon channel in the network Slack.
+Questions? Ask in the [#hackathon-2026](https://proxify.slack.com/archives/C0CM2646JDD) channel in the network Slack.
 
 ---
 
