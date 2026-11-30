@@ -6,13 +6,13 @@ A five-day solo hackathon for developers in the Proxify network. Pick one of two
 
 ### The challenges
 
-**Learning paths**
+**Go beyond your stack**
 
-Build a service that takes a developer's current skills and a goal, such as a role, a project or a new stack, and returns a personal learning path they can work through step by step. You build it with coding agents, in a stack outside your own.
+Build a service that takes a developer's current skills and a goal, such as a role, a project or a new stack, and returns a personal learning path they can work through step by step.
 
-**Agent that learns**
+**Never say it twice**
 
-Give your coding agent a memory for a project, so you never say the same thing twice. You build it as a Claude Code plugin: it keeps what was agreed and why, ends a rule when it stops applying, and brings the right part back at the right moment in a later session.
+Build a Claude Code plugin that learns your project as you work, notices when something stops being true, and brings back the right thing at the moment it matters.
 
 ### Timeline
 
@@ -20,7 +20,7 @@ All times CET.
 
 | When | What happens |
 |---|---|
-| **Monday, November 30, 09:00** | Registration opens. Apply with the email you use in the Proxify network and pick a challenge. |
+| **Monday, November 30, 12:00** | Registration opens. Apply with the email you use in the Proxify network and pick a challenge. |
 | **Thursday, December 3, 12:00** | Registration closes. Your challenge is locked in. |
 | **Friday, December 4, 09:00** | Kick-off. Your challenge's full brief and starter kit open, and you start building. |
 | **Wednesday, December 9, 09:00** | Submission deadline. Submit your entry in the hackathons app before then. |
