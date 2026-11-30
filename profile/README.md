@@ -20,7 +20,7 @@ All times CET.
 
 | When | What happens |
 |---|---|
-| **Monday, November 30, 09:00** | Registration opens. Apply with the email you use in the Proxify network and pick a challenge. |
+| **Monday, November 30, 12:00** | Registration opens. Apply with the email you use in the Proxify network and pick a challenge. |
 | **Thursday, December 3, 12:00** | Registration closes. Your challenge is locked in. |
 | **Friday, December 4, 09:00** | Kick-off. Your challenge's full brief and starter kit open, and you start building. |
 | **Wednesday, December 9, 09:00** | Submission deadline. Submit your entry in the hackathons app before then. |
